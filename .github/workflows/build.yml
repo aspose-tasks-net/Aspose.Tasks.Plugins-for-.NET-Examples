@@ -12,6 +12,8 @@ jobs:
     strategy:
       matrix:
         example:
+          - examples/tasks/project-to-pdf-converter
+          - examples/tasks/mpp-to-excel
           - examples/tasks/mpp-to-html
           - examples/tasks/mpp-to-png
           - examples/tasks/read-project-data

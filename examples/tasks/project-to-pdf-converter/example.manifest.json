@@ -1,0 +1,33 @@
+{
+  "scenario_id": "tasks-project-to-pdf-converter",
+  "package_id": "Aspose.Tasks",
+  "package_version": "24.12.0",
+  "target_framework": "net8.0",
+  "namespace_source": "NON_LOWCODE_PLUGIN",
+  "public_repo_kind": "PLUGIN_EXAMPLES",
+  "folder_namespace_segment": "",
+  "discovery_method": "PLUGIN_PAGE_PROBE",
+  "canonical_url": "https://products.aspose.net/tasks/project-to-pdf-converter/",
+  "claimed_symbols": [
+    "Directory.CreateDirectory",
+    "project.RootTask.Children.Add",
+    "project.RootTask.Children.Add",
+    "project.RootTask.Children.Add",
+    "project.Save"
+  ],
+  "status": "generated",
+  "input_strategy": "programmatic",
+  "input_files": [],
+  "input_format": "",
+  "output_format": ".pdf",
+  "operation_kind": "convert",
+  "expected_output_extension": ".pdf",
+  "contract_input_format": "",
+  "contract_output_format": ".pdf",
+  "contract_operation_kind": "convert",
+  "contract_output_kind": "file",
+  "contract_output_cardinality": "single",
+  "contract_id": "tasks/project-to-pdf-converter",
+  "proven_wave": "W9",
+  "pclc_eligible": true
+}
