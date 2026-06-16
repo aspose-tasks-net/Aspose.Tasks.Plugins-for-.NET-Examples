@@ -1,0 +1,15 @@
+{
+  "package": "tasks/mpp-to-excel",
+  "sprint": "nonlowcode-publication-W9",
+  "date": "2026-06-16",
+  "nuget_package": "Aspose.Tasks 24.12.0",
+  "canonical_url": "https://products.aspose.net/tasks/mpp-to-excel/",
+  "api_used": "project.Save, Directory.CreateDirectory, project.RootTask.Children.Add",
+  "restore": "PASS",
+  "build": "PASS",
+  "run": "UNTESTED",
+  "output_files": [],
+  "output_validation_status": "BUILD_VERIFIED",
+  "proven_wave": "W9",
+  "pclc_eligible": true
+}
