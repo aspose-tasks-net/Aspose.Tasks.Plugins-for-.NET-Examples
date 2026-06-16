@@ -1,0 +1,15 @@
+{
+  "package": "tasks/mpp-to-png",
+  "sprint": "nonlowcode-publication-W11",
+  "date": "2026-06-16",
+  "nuget_package": "Aspose.Tasks 24.12.0",
+  "canonical_url": "https://products.aspose.net/tasks/mpp-to-png/",
+  "api_used": "project.Save, Directory.CreateDirectory, project.RootTask.Children.Add",
+  "restore": "PASS",
+  "build": "PASS",
+  "run": "UNTESTED",
+  "output_files": [],
+  "output_validation_status": "BUILD_VERIFIED",
+  "proven_wave": "W11",
+  "pclc_eligible": true
+}
